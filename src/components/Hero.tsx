@@ -35,15 +35,15 @@ const Hero = () => {
             </h1>
 
             <div className="flex flex-wrap justify-center gap-3 mb-6">
-              <span className="px-4 py-2 bg-gradient-to-r from-blue-100 to-blue-50 text-blue-700 rounded-full font-semibold text-sm md:text-base border border-blue-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105">
+              {/* <span className="px-4 py-2 bg-gradient-to-r from-blue-100 to-blue-50 text-blue-700 rounded-full font-semibold text-sm md:text-base border border-blue-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105">
                 Software Engineer
-              </span>
+              </span> */}
               <span className="px-4 py-2 bg-gradient-to-r from-teal-100 to-teal-50 text-teal-700 rounded-full font-semibold text-sm md:text-base border border-teal-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105">
                 Full Stack Developer
               </span>
-              <span className="px-4 py-2 bg-gradient-to-r from-slate-100 to-slate-50 text-slate-700 rounded-full font-semibold text-sm md:text-base border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105">
+              {/* <span className="px-4 py-2 bg-gradient-to-r from-slate-100 to-slate-50 text-slate-700 rounded-full font-semibold text-sm md:text-base border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105">
                 Backend Developer
-              </span>
+              </span> */}
             </div>
           </div>
         </div>
